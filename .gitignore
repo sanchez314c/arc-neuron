@@ -1,0 +1,45 @@
+# Dependencies
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS junk
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.Spotlight-V100
+
+# Logs & temp
+*.log
+*.tmp
+.cache/
+
+# Testing & coverage
+coverage/
+.pytest_cache/
+htmlcov/
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project-specific
+archive/
+legacy/

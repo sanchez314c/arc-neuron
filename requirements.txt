@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+# Optional, if you add real API clients:
+# openai
+# anthropic
+# google-generativeai
+# transformers # if you enable the BERT model in multimodal_ai_integration.py
+# tiktoken # if you use the token estimator
