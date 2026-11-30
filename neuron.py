@@ -86,6 +86,8 @@ def parse_grid(grid_str: str) -> np.ndarray:
 
 def grid_to_string(grid: np.ndarray) -> str:
     """Convert a numpy array to a string representation."""
+    if grid.ndim == 1:
+        grid = grid.reshape(1, -1)
     return '\n'.join(' '.join(str(cell) for cell in row) for row in grid)
 
 def run_neuron_cli():
