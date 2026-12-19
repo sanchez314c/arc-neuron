@@ -43,3 +43,5 @@ htmlcov/
 # Project-specific
 archive/
 legacy/
+!.env.example
+node_modules/

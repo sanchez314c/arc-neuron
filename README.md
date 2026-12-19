@@ -1,3 +1,6 @@
+> **IN PROGRESS. USE AT YOUR OWN RISK.**
+> This project is unfinished and changes without notice.
+
 # NEURON ARC
 
 **N.E.U.R.O.N.** stands for Neuromorphic Ensemble of Unified Responsive Operational Nodes. It's an experimental Python framework for tackling the [Abstraction and Reasoning Corpus (ARC)](https://github.com/fchollet/ARC) challenge.
